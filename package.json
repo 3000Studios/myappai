@@ -85,10 +85,10 @@
     "openai": "^6.29.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router-dom": "^7.9.5",
+    "react-router-dom": "^7.18.8",
     "stripe": "^20.4.1",
     "three": "^0.183.2",
-    "vite": "^8.0.10"
+    "vite": "^8.4.5"
   },
   "devDependencies": {
     "@eslint/js": "^9.23.0",
@@ -98,7 +98,7 @@
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.0",
-    "concurrently": "^9.2.1",
+    "concurrently": "^9.2.5",
     "cross-env": "^10.1.0",
     "eslint": "^10.0.3",
     "globals": "^16.4.0",
@@ -109,8 +109,8 @@
     "prettier": "^3.9.4",
     "rollup-plugin-visualizer": "^6.0.3",
     "typescript": "^5.9.3",
-    "vitest": "^3.2.4",
-    "wrangler": "^4.77.0"
+    "vitest": "^4.1.11",
+    "wrangler": "^4.176.2"
   },
   "optionalDependencies": {
     "@rollup/rollup-win32-x64-msvc": "^4.60.0"
